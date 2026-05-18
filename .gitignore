@@ -1,0 +1,34 @@
+# Build output
+build/
+*.o
+*.a
+*.so
+*.out
+dist/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Dependencies
+venv/
+env/
+.venv/
